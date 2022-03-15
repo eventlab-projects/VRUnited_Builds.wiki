@@ -3,8 +3,8 @@
   <li>[[Execution]]</li>
   <li>[[Appendices]]
     <ul>
-      <li>[[Apendix A: Installing an APK...|Appendix A]]
-      <li>[[Appendix B]]
+      <li>[[Appendix A: Installing an APK...|Appendix A]]
+      <li>[[Appendix B: Where is VRUnited installed?|Appendix B]]
     </ul>
   </li>
 </ul>
