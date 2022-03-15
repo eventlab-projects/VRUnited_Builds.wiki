@@ -1,0 +1,1 @@
+You can extend VRUnited with your own avatars and scenes by using the [https://github.com/eventlab-projects/VRUnited_SDK](VRUnited_SDK). 
