@@ -20,3 +20,9 @@ If you are going to host a new game session, select _Create Room_. Then you simp
 
 [[img/execution/04.png]]
 
+On the other hand, if you are going to join to an already created room, select _Join Room_. A dynamic list of the active rooms is shown. This list is updated as new rooms are created or existing ones are closed, so select the room you want to join from the list. 
+
+[[img/execution/05.png]]
+
+Remember that each room is like a different instance of the game. So if you want to meet with a specific group of people, you need to agree on which room you are going to meet. Communication between different rooms is not possible by design. 
+
