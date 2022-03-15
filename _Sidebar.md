@@ -3,7 +3,7 @@
   <li>[[Execution]]</li>
   <li>[[Appendices]]
     <ul>
-      <li>[(Test)[Appendix A]]
+      <li>[Appendix A](Apendix A: Installing an APK...)
       <li>[[Appendix B]]
     </ul>
   </li>
