@@ -3,7 +3,7 @@
   <li>[[Execution]]</li>
   <li>[[Appendices]]
     <ul>
-      <li>(Pepito)[[Appendix A]]
+      <li>[(Test)[Appendix A]]
       <li>[[Appendix B]]
     </ul>
   </li>
