@@ -6,3 +6,15 @@ You can add new avatars for embodiment. To do so, click the button _Add Characte
 
 [[img/execution/01.png]]
 
+If the code is correct, the new avatar will be unlocked and you’ll be able to select it. 
+
+[[img/execution/02.png]]
+
+Click on the arrow like buttons in order to go through all the unlocked avatars, and when you are happy with your selection, click the button _Select_. The unlocked avatars as well as your avatar selection are stored, so the next time you execute the application, those avatars will be already unlocked and by default, the last used avatar will be selected. 
+
+Next you will go to the _Lobby_ screen, which basically allows you to create a new room to host a new instance of the game, or joining to an existing room. 
+
+[[img/execution/03.png]]
+
+
+
