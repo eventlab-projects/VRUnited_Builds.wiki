@@ -16,5 +16,7 @@ Next you will go to the _Lobby_ screen, which basically allows you to create a n
 
 [[img/execution/03.png]]
 
+If you are going to host a new game session, select _Create Room_. Then you simply set the name for the new room and click on _OK_. You will create and join the room automatically. 
 
+[[img/execution/04.png]]
 
