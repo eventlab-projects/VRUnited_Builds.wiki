@@ -1,1 +1,1 @@
-* **Recalibrate:**
+* **Recalibrate:** If you physically move after the calibration process is done, there will be a mismatch between your physical body and your virtual counterpart representation. To fix this, simply look forward and press the _Y_ button on your left controller. 
