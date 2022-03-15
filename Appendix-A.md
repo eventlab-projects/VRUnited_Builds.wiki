@@ -1,4 +1,4 @@
-# Appendix A: Installing an APK from your computer using SideQuest
+# Installing an APK from your computer using SideQuest
 
 This step is necessary only if you are going to run VRUnited in a mobile platform, like _Quest_ and _Pico_. [SideQuest](https://sidequestvr.com/) is a third-party application that makes sideloading content onto your Android VR Headset (tipycally Oculus Quest and Pico families) really easy. To start with, simply [download](https://sidequestvr.com/setup-howto) the version that matches your system.
 
